@@ -7,8 +7,9 @@ Restaurant businesses need to undersatnd customer behavior, ratings, and sales t
 * MySQL
 * Power Bi
 * Microsoft Excel
-# Tools Used 
-* MySQl
-* Power BI
-* Tableau
 # Key features 
+* City-wise restaurant analysis
+* Cuisine performance analysis
+* Customer rating insights
+* Interactive Dashboard visualizations
+  
